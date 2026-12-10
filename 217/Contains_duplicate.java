@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class Contains_duplicate {
     static class Solution {
         public boolean containsDuplicate(int[] nums) {
             Set<Integer> seen = new HashSet<>();
